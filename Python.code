@@ -1,0 +1,31 @@
+# A simple function to calculate the age of a car
+def calculate_age(current_year, manufacture_year):
+    return current_year - manufacture_year
+
+# Main execution block
+if __name__ == "__main__":
+    # Printing a simple message to the console
+    print("Hello, Python World!")
+    print("-" * 20)
+
+    # Variables and a Dictionary to store data
+    car_info = {
+        "brand": "Tesla",
+        "year": 2022
+    }
+
+    # Calling the function
+    car_age = calculate_age(2026, car_info["year"])
+
+    # Printing results using an f-string (formatted string)
+    print(f"Car Brand: {car_info['brand']}")
+    print(f"Year of Manufacture: {car_info['year']}")
+    print(f"The car is {car_age} years old.")
+
+    print("-" * 20)
+
+    # Quick demo of a list and a loop
+    features = ["Autopilot", "Electric", "Touchscreen"]
+    print("Features:")
+    for feature in features:
+        print(f"- {feature}")
