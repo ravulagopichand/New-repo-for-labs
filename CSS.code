@@ -9,7 +9,7 @@
     --transition-speed: 0.3s;
 }
 
-/* 2. Global Reset to ensure consistent sizing across browsers */
+/* 2. Global Reset to ensure consistent  sizing across browsers */
 * {
     margin: 0;
     padding: 0;
