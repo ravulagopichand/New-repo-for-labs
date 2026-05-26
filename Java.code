@@ -1,0 +1,33 @@
+// A simple Class representing a Car
+class Car {
+    // Attributes (Variables)
+    String brand;
+    int year;
+
+    // Constructor to initialize the attributes
+    public Car(String brand, int year) {
+        this.brand = brand;
+        this.year = year;
+    }
+
+    // Method (Behavior)
+    public void displayDetails() {
+        System.out.println("Car Brand: " + brand);
+        System.out.println("Year of Manufacture: " + year);
+    }
+}
+
+// Main class containing the program's entry point
+public class Main {
+    public static void main(String[] args) {
+        // Printing a simple message to the console
+        System.out.println("Hello, Java World!");
+        System.out.println("-------------------");
+
+        // Creating an object (instance) of the Car class
+        Car myCar = new Car("Toyota", 2024);
+
+        // Calling the method using the object
+        myCar.displayDetails();
+    }
+}
