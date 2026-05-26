@@ -1,0 +1,83 @@
+/* 1. CSS Variables (Custom Properties) for easy theme management */
+:root {
+    --primary-color: #3498db;
+    --dark-bg: #2c3e50;
+    --light-bg: #f8f9fa;
+    --text-color: #333333;
+    --white: #ffffff;
+    --border-radius: 8px;
+    --transition-speed: 0.3s;
+}
+
+/* 2. Global Reset to ensure consistent sizing across browsers */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+    padding: 40px 20px;
+}
+
+/* 3. Layout Component using Flexbox */
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Allows cards to drop to the next line on small screens */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 4. Component Styling */
+.profile-card {
+    background-color: var(--white);
+    border-radius: var(--border-radius);
+    padding: 24px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+    /* Prepares the card for a smooth lift effect on hover */
+    transition: transform var(--transition-speed) ease, 
+                box-shadow var(--transition-speed) ease;
+}
+
+/* 5. Pseudo-classes (Hover state) */
+.profile-card:hover {
+    transform: translateY(-5px); /* Lifts the card slightly */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.profile-card h3 {
+    color: var(--dark-bg);
+    margin-bottom: 8px;
+}
+
+.profile-card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* 6. Button Component with Transitions */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transition-speed) ease;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9; /* Slightly darker shade on hover */
+}
